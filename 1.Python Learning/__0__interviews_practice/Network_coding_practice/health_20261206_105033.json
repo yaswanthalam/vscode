@@ -1,0 +1,304 @@
+{
+    "R2": {
+        "status": "SUCCESS",
+        "data": {
+            "overall_status": "PASSED",
+            "checks": {
+                "interfaces": {
+                    "status": "PASSED",
+                    "data": {
+                        "up": [
+                            "Ethernet1/0",
+                            "Ethernet1/1",
+                            "Ethernet1/2",
+                            "Ethernet1/3",
+                            "Loopback0"
+                        ],
+                        "admin_down": [
+                            "FastEthernet0/0",
+                            "Ethernet1/4",
+                            "Ethernet1/5",
+                            "Ethernet1/6",
+                            "Ethernet1/7"
+                        ],
+                        "operational_down": []
+                    }
+                },
+                "bgp": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "1.1.1.1"
+                        ],
+                        "actual_established": [
+                            "1.1.1.1"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_established": []
+                    }
+                },
+                "ospf": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "1.1.1.1",
+                            "3.3.3.3"
+                        ],
+                        "actual_full": [
+                            "1.1.1.1",
+                            "3.3.3.3"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_full": []
+                    }
+                }
+            }
+        }
+    },
+    "R1": {
+        "status": "SUCCESS",
+        "data": {
+            "overall_status": "PASSED",
+            "checks": {
+                "interfaces": {
+                    "status": "PASSED",
+                    "data": {
+                        "up": [
+                            "Ethernet1/0",
+                            "Ethernet1/1",
+                            "Ethernet1/2",
+                            "Ethernet1/3",
+                            "Ethernet1/4",
+                            "Ethernet1/5",
+                            "Loopback0"
+                        ],
+                        "admin_down": [
+                            "FastEthernet0/0",
+                            "Ethernet1/6",
+                            "Ethernet1/7"
+                        ],
+                        "operational_down": []
+                    }
+                },
+                "bgp": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "10.0.14.2",
+                            "10.0.15.2",
+                            "10.0.46.2",
+                            "2.2.2.2",
+                            "3.3.3.3"
+                        ],
+                        "actual_established": [
+                            "10.0.14.2",
+                            "10.0.15.2",
+                            "10.0.46.2",
+                            "2.2.2.2",
+                            "3.3.3.3"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_established": []
+                    }
+                },
+                "ospf": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "2.2.2.2",
+                            "3.3.3.3"
+                        ],
+                        "actual_full": [
+                            "2.2.2.2",
+                            "3.3.3.3"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_full": []
+                    }
+                }
+            }
+        }
+    },
+    "R3": {
+        "status": "SUCCESS",
+        "data": {
+            "overall_status": "PASSED",
+            "checks": {
+                "interfaces": {
+                    "status": "PASSED",
+                    "data": {
+                        "up": [
+                            "Ethernet1/0",
+                            "Ethernet1/1",
+                            "Ethernet1/2",
+                            "Ethernet1/3",
+                            "Loopback0"
+                        ],
+                        "admin_down": [
+                            "FastEthernet0/0",
+                            "Ethernet1/4",
+                            "Ethernet1/5",
+                            "Ethernet1/6",
+                            "Ethernet1/7"
+                        ],
+                        "operational_down": []
+                    }
+                },
+                "bgp": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "1.1.1.1"
+                        ],
+                        "actual_established": [
+                            "1.1.1.1"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_established": []
+                    }
+                },
+                "ospf": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "1.1.1.1",
+                            "2.2.2.2"
+                        ],
+                        "actual_full": [
+                            "1.1.1.1",
+                            "2.2.2.2"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_full": []
+                    }
+                }
+            }
+        }
+    },
+    "R5": {
+        "status": "SUCCESS",
+        "data": {
+            "overall_status": "PASSED",
+            "checks": {
+                "interfaces": {
+                    "status": "PASSED",
+                    "data": {
+                        "up": [
+                            "Ethernet1/0",
+                            "Ethernet1/1",
+                            "Ethernet1/2",
+                            "Ethernet1/3",
+                            "Loopback0"
+                        ],
+                        "admin_down": [
+                            "FastEthernet0/0",
+                            "Ethernet1/4",
+                            "Ethernet1/5",
+                            "Ethernet1/6",
+                            "Ethernet1/7"
+                        ],
+                        "operational_down": []
+                    }
+                },
+                "bgp": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "10.0.15.1",
+                            "10.0.45.1"
+                        ],
+                        "actual_established": [
+                            "10.0.15.1",
+                            "10.0.45.1"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_established": []
+                    }
+                },
+                "ospf": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [],
+                        "actual_full": [],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_full": []
+                    }
+                }
+            }
+        }
+    },
+    "R4": {
+        "status": "SUCCESS",
+        "data": {
+            "overall_status": "PASSED",
+            "checks": {
+                "interfaces": {
+                    "status": "PASSED",
+                    "data": {
+                        "up": [
+                            "Ethernet1/0",
+                            "Ethernet1/1",
+                            "Ethernet1/2",
+                            "Ethernet1/3",
+                            "Ethernet1/4",
+                            "Loopback0"
+                        ],
+                        "admin_down": [
+                            "FastEthernet0/0",
+                            "Ethernet1/5",
+                            "Ethernet1/6",
+                            "Ethernet1/7"
+                        ],
+                        "operational_down": []
+                    }
+                },
+                "bgp": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [
+                            "10.0.14.1",
+                            "10.0.45.2",
+                            "10.0.46.1"
+                        ],
+                        "actual_established": [
+                            "10.0.14.1",
+                            "10.0.45.2",
+                            "10.0.46.1"
+                        ],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_established": []
+                    }
+                },
+                "ospf": {
+                    "status": "PASSED",
+                    "data": {
+                        "status": "PASSED",
+                        "expected": [],
+                        "actual_full": [],
+                        "missing": [],
+                        "unexpected": [],
+                        "not_full": []
+                    }
+                }
+            }
+        }
+    }
+}
