@@ -1,0 +1,10 @@
+{
+  "neighbors": [
+    {"ip": "10.0.0.1", "state": "Established"},
+    {"ip": "10.0.0.2", "state": "Idle"},
+    {"ip": "10.0.0.3", "state": "Active"},
+    {"ip": "10.0.0.4", "state": "Established"},
+    {"ip": "10.0.0.5", "state": "Connect"},
+    {"ip": "10.0.0.6", "state": "OpenSent"}
+  ]
+}
