@@ -6,7 +6,7 @@ defaults:
 
 devices:
   R1:
-    host: 192.168.32.184
+    host: 192.168.32.208
     asn: 65001
     management_interface: Ethernet1/5
     loopback: 1.1.1.1
@@ -21,7 +21,7 @@ devices:
       - 10.0.46.2
 
   R2:
-    host: 192.168.32.185
+    host: 192.168.32.204
     asn: 65001
     management_interface: Ethernet1/3
     loopback: 2.2.2.2
@@ -33,7 +33,7 @@ devices:
     
 
   R3:
-    host: 192.168.32.186
+    host: 192.168.32.207
     asn: 65001
     management_interface: Ethernet1/3
     loopback: 3.3.3.3
@@ -44,7 +44,7 @@ devices:
       - 1.1.1.1
 
   R4:
-    host: 192.168.32.187
+    host: 192.168.32.206
     asn: 65002
     management_interface: Ethernet1/4
     loopback: 4.4.4.4
@@ -55,7 +55,7 @@ devices:
       - 10.0.46.1
 
   R5:
-    host: 192.168.32.188
+    host: 192.168.32.205
     asn: 65003
     management_interface: Ethernet1/3
     loopback: 5.5.5.5
