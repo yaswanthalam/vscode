@@ -1,0 +1,176 @@
+Building configuration...
+
+Current configuration : 2708 bytes
+!
+upgrade fpd auto
+version 12.4
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+!
+hostname R1
+!
+boot-start-marker
+boot-end-marker
+!
+logging message-counter syslog
+!
+no aaa new-model
+ip source-route
+ip cef
+!
+!
+!
+!
+no ip domain lookup
+ip domain name lab.local
+no ipv6 cef
+!
+multilink bundle-name authenticated
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+username automation privilege 15 secret 5 $1$DqUa$2wMXalenJbS96qbAvg.W40
+archive
+ log config
+  hidekeys
+! 
+!
+!
+!
+!
+ip ssh version 2
+!
+!
+!
+!
+interface Loopback0
+ ip address 1.1.1.1 255.255.255.255
+!
+interface FastEthernet0/0
+ no ip address
+ shutdown
+ duplex half
+!
+interface Ethernet1/0
+ description R1-to-R3
+ ip address 10.0.13.1 255.255.255.252
+ ip ospf network point-to-point
+ duplex half
+!
+interface Ethernet1/1
+ ip address 10.0.12.1 255.255.255.252
+ ip ospf network point-to-point
+ duplex half
+!
+interface Ethernet1/2
+ ip address 10.0.14.1 255.255.255.252
+ duplex half
+!
+interface Ethernet1/3
+ description EBGp_to_R5
+ ip address 10.0.15.1 255.255.255.252
+ duplex half
+!
+interface Ethernet1/4
+ description EBGP-SECONF-LINK-TO-R4
+ ip address 10.0.46.1 255.255.255.252
+ duplex half
+!
+interface Ethernet1/5
+ description Automation_IP
+ ip address dhcp
+ duplex half
+!
+interface Ethernet1/6
+ no ip address
+ shutdown
+ duplex half
+!
+interface Ethernet1/7
+ no ip address
+ shutdown
+ duplex half
+!
+router ospf 1
+ router-id 1.1.1.1
+ log-adjacency-changes
+ passive-interface default
+ no passive-interface Ethernet1/0
+ no passive-interface Ethernet1/1
+ network 1.1.1.1 0.0.0.0 area 0
+ network 10.0.12.0 0.0.0.3 area 0
+ network 10.0.13.0 0.0.0.3 area 0
+!
+router bgp 65001
+ no synchronization
+ bgp router-id 1.1.1.1
+ bgp log-neighbor-changes
+ neighbor 2.2.2.2 remote-as 65001
+ neighbor 2.2.2.2 update-source Loopback0
+ neighbor 2.2.2.2 route-reflector-client
+ neighbor 2.2.2.2 next-hop-self
+ neighbor 2.2.2.2 send-community
+ neighbor 3.3.3.3 remote-as 65001
+ neighbor 3.3.3.3 update-source Loopback0
+ neighbor 3.3.3.3 route-reflector-client
+ neighbor 3.3.3.3 next-hop-self
+ neighbor 3.3.3.3 send-community
+ neighbor 10.0.14.2 remote-as 65002
+ neighbor 10.0.14.2 description EBGP-to-R4
+ neighbor 10.0.14.2 send-community
+ neighbor 10.0.15.2 remote-as 65003
+ neighbor 10.0.15.2 send-community
+ neighbor 10.0.46.2 remote-as 65002
+ neighbor 10.0.46.2 description EBGP-SECOND-LINK-TO-R4
+ neighbor 10.0.46.2 send-community
+ no auto-summary
+!
+ip forward-protocol nd
+no ip http server
+no ip http secure-server
+!
+ip bgp-community new-format
+!
+!
+!
+!
+!
+!
+!
+!
+control-plane
+!
+!
+!
+!
+!
+!
+!
+gatekeeper
+ shutdown
+!
+!
+line con 0
+ logging synchronous
+ stopbits 1
+line aux 0
+ stopbits 1
+line vty 0 4
+ login local
+ transport input ssh
+!
+end
